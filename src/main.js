@@ -155,7 +155,6 @@ function initScroll() {
   lenis.on('scroll', ScrollTrigger.update);
   gsap.ticker.add((t) => lenis.raf(t * 1000));
   gsap.ticker.lagSmoothing(0);
-  lenis.stop();
 }
 function scrollTo(target) {
   const el = typeof target === 'string' ? $(target) : target;
@@ -207,8 +206,8 @@ function initChrome() {
   }
 }
 
-/* ---------------- Gate & intro ---------------- */
-let entered = false;
+/* ---------------- Intro ---------------- */
+let entered = true;
 function heroIntro() {
   const word = $('.hero__word');
   word.innerHTML = [...'CAUDILLA'].map((c) => `<span class="ch">${c}</span>`).join('');
@@ -220,23 +219,6 @@ function heroIntro() {
     .from('.hero__script', { opacity: 0, y: 30, filter: 'blur(10px)', duration: 1.8 }, 1)
     .from('.hero__loc, .hero__scroll', { opacity: 0, y: 16, duration: 1.2, stagger: .1 }, 1.3)
     .fromTo('.header', { yPercent: -100, autoAlpha: 0, transition: 'none' }, { yPercent: 0, autoAlpha: 1, duration: 1.4, clearProps: 'all' }, 1.1);
-}
-function enter(instant) {
-  if (entered) return; entered = true;
-  store.set('caudilla-entered', '1');
-  const gate = $('#gate');
-  const done = () => { gate.remove(); document.body.classList.remove('is-locked'); lenis?.start(); initReveals(); initFire(); ScrollTrigger.refresh(); };
-  heroIntro();
-  if (instant || REDUCED) return done();
-  gsap.timeline({ onComplete: done })
-    .to('.gate__inner', { y: -30, opacity: 0, duration: .8, ease: 'power3.in' })
-    .to(gate, { clipPath: 'inset(0 0 100% 0)', duration: 1.1, ease: 'expo.inOut' }, '-=.2');
-}
-function initGate() {
-  if (store.get('caudilla-entered')) { enter(true); return; }
-  new Embers($('.gate .embers')).start();
-  if (!REDUCED) gsap.from('.gate__inner > *', { y: 26, opacity: 0, duration: 1.4, stagger: .12, ease: 'expo.out', delay: .2 });
-  $('#gate-enter').addEventListener('click', () => enter(false));
 }
 
 /* ---------------- Scroll choreography ---------------- */
@@ -252,7 +234,7 @@ function initReveals() {
       yPercent: 110, rotate: 2.5, duration: 1.5, stagger: .12, ease: 'expo.out',
       scrollTrigger: { trigger: el, start: 'top 85%' },
     }));
-    $$('.kicker, .chapter').forEach((el) => gsap.from(el, { opacity: 0, x: -20, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 90%' } }));
+    $$('.kicker').forEach((el) => gsap.from(el, { opacity: 0, x: -20, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 90%' } }));
     $$('.fade').forEach((el) => gsap.from(el, { opacity: 0, y: 40, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 88%' } }));
     $$('.reveal-img').forEach((fig) => {
       const tl = gsap.timeline({ scrollTrigger: { trigger: fig, start: 'top 82%' } });
@@ -302,6 +284,8 @@ hydrateLinks();
 applyLang(lang);
 initScroll();
 initChrome();
-$$('.embers').forEach((c) => { if (!c.closest('.gate')) new Embers(c); });
-initGate();
+$$('.embers').forEach((c) => new Embers(c));
+heroIntro();
+initReveals();
+initFire();
 addEventListener('load', () => ScrollTrigger.refresh());

@@ -1,8 +1,5 @@
 export const DICT = {
   es: {
-    gate_kicker: 'Bienvenido',
-    gate_text: 'Al ingresar a nuestro mundo confirmas que eres mayor de edad y que disfrutas del vino y la coctelería de manera responsable.',
-    gate_enter: 'Ingresar',
     nav_menu: 'Menú',
     nav_close: 'Cerrar',
     nav_reserve: 'Reservar',
@@ -58,9 +55,6 @@ export const DICT = {
     footer_resp: 'Disfruta con responsabilidad.',
   },
   en: {
-    gate_kicker: 'Welcome',
-    gate_text: 'By entering our world you confirm you are of legal drinking age and committed to enjoying wine and cocktails responsibly.',
-    gate_enter: 'Enter',
     nav_menu: 'Menu',
     nav_close: 'Close',
     nav_reserve: 'Reserve',

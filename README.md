@@ -4,7 +4,7 @@ Website for **Caudilla** (@caudilla.bo), a contemporary steak & wine grill in Sa
 
 ## Stack
 - **Vite** (static build, no framework runtime)
-- **GSAP + ScrollTrigger**: entry reveal, split-line headlines, clip-path image reveals, pinned horizontal "cuts" gallery, scroll-scrubbed quote
+- **GSAP + ScrollTrigger**: hero intro, split-line headlines, clip-path image reveals, pinned horizontal "cuts" gallery, scroll-scrubbed quote
 - **Lenis** smooth scrolling
 - Canvas **ember particle** system (paused off-screen, disabled for `prefers-reduced-motion`)
 - ES / EN toggle (`src/i18n.js`)
@@ -12,7 +12,6 @@ Website for **Caudilla** (@caudilla.bo), a contemporary steak & wine grill in Sa
 ## Content sources
 - Menu, prices, hours, address, phone, reservation links and photography: caudilla.com and @caudilla.bo
 - Atmosphere photography (fire, wine): Unsplash (free licence)
-- Design language inspired by rupert-rothschildvignerons.com (age gate, numbered chapters, serif + script typography, brass on dark)
 
 ## Editing
 | What | Where |
