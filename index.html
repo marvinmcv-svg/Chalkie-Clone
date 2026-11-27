@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caudilla — Una parrilla contemporánea · Santa Cruz, Bolivia</title>
+  <meta name="description" content="Caudilla, una parrilla contemporánea en Santa Cruz de la Sierra. Cortes a la brasa, cava y coctelería de autor. Nuevo concepto de El Arriero. Reserva tu mesa." />
+  <meta name="theme-color" content="#0c0907" />
+  <meta property="og:title" content="Caudilla — Una parrilla contemporánea" />
+  <meta property="og:description" content="Cortes a la brasa, cava y coctelería. Santa Cruz de la Sierra, Bolivia. The Caudilla way." />
+  <meta property="og:image" content="https://caudilla.com/wp-content/uploads/2025/12/img-inicio-3.jpg" />
+  <meta property="og:type" content="restaurant" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://caudilla.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Pinyon+Script&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Caudilla",
+    "servesCuisine": ["Parrilla", "Steakhouse", "Cocktails"],
+    "priceRange": "$$$",
+    "telephone": "+591 622 44716",
+    "address": {"@type": "PostalAddress", "streetAddress": "Edificio Green Tower Torre II, Planta Baja, Equipetrol", "addressLocality": "Santa Cruz de la Sierra", "addressCountry": "BO"},
+    "acceptsReservations": "https://tinyurl.com/Caudillareservations",
+    "sameAs": ["https://www.instagram.com/caudilla.bo/", "https://www.facebook.com/people/Caudilla/61574455239008/"],
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday"], "opens": "12:00", "closes": "15:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday"], "opens": "19:00", "closes": "23:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday","Friday","Saturday"], "opens": "12:00", "closes": "23:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:30", "closes": "15:30"}
+    ]
+  }
+  </script>
+</head>
+<body class="is-locked">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span></span></div>
+
+  <!-- ENTRY GATE -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-k">
+    <canvas class="embers" data-count="60" aria-hidden="true"></canvas>
+    <div class="gate__inner">
+      <p class="kicker" id="gate-k" data-i18n="gate_kicker">Bienvenido</p>
+      <img class="gate__logo" data-src="logo" alt="Caudilla" />
+      <p class="script gate__script">the Caudilla way</p>
+      <p class="gate__text" data-i18n="gate_text"></p>
+      <div class="gate__actions">
+        <button class="btn btn--brass" id="gate-enter"><span data-i18n="gate_enter">Ingresar</span></button>
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button data-lang="es" class="is-active">ES</button><i>/</i><button data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <button class="header__menu" id="menu-open" aria-expanded="false" aria-controls="nav">
+      <span class="burger"><i></i><i></i></span><span class="label" data-i18n="nav_menu">Menú</span>
+    </button>
+    <a href="#top" class="header__logo" aria-label="Caudilla — inicio"><img data-src="logo" alt="Caudilla" /></a>
+    <div class="header__right">
+      <div class="lang lang--sm" role="group" aria-label="Idioma / Language">
+        <button data-lang="es" class="is-active">ES</button><i>/</i><button data-lang="en">EN</button>
+      </div>
+      <a class="btn btn--line" data-link="reserve" target="_blank" rel="noopener"><span data-i18n="nav_reserve">Reservar</span></a>
+    </div>
+  </header>
+
+  <!-- FULLSCREEN NAV -->
+  <nav class="nav" id="nav" aria-hidden="true">
+    <div class="nav__bg" data-bg="fire"></div>
+    <div class="nav__inner">
+      <ol class="nav__list">
+        <li><a href="#historia"><small>01/</small><span data-i18n="nav_story">Nuestra Historia</span></a></li>
+        <li><a href="#fuego"><small>02/</small><span data-i18n="nav_fire">El Fuego</span></a></li>
+        <li><a href="#carta"><small>03/</small><span data-i18n="nav_carta">La Carta</span></a></li>
+        <li><a href="#cava"><small>04/</small><span data-i18n="nav_cava">Cava & Coctelería</span></a></li>
+        <li><a href="#galeria"><small>05/</small><span data-i18n="nav_gallery">Galería</span></a></li>
+        <li><a href="#visita"><small>06/</small><span data-i18n="nav_visit">Reservas & Ubicación</span></a></li>
+      </ol>
+      <div class="nav__aside">
+        <p class="script">the Caudilla way</p>
+        <a data-link="phone" class="nav__meta"></a>
+        <a data-link="instagram" target="_blank" rel="noopener" class="nav__meta">@caudilla.bo</a>
+        <p class="nav__meta">Green Tower II — Equipetrol</p>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__media"><div class="hero__img" data-bg="fire"></div></div>
+      <canvas class="embers" data-count="110" aria-hidden="true"></canvas>
+      <div class="hero__vignette"></div>
+      <div class="hero__content">
+        <p class="kicker hero__kicker" data-i18n="hero_kicker">Una parrilla contemporánea</p>
+        <h1 class="hero__title" aria-label="Caudilla">
+          <span class="hero__word">CAUDILLA</span>
+        </h1>
+        <p class="script hero__script">the Caudilla way</p>
+        <p class="hero__loc" data-i18n="hero_loc"></p>
+      </div>
+      <a href="#historia" class="hero__scroll"><span data-i18n="hero_scroll">Descubre</span><i></i></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Parrilla</span><b>✦</b><span>Cava</span><b>✦</b><span>Coctelería</span><b>✦</b><span>Santa Cruz de la Sierra</span><b>✦</b><span>The Caudilla Way</span><b>✦</b>
+        <span>Parrilla</span><b>✦</b><span>Cava</span><b>✦</b><span>Coctelería</span><b>✦</b><span>Santa Cruz de la Sierra</span><b>✦</b><span>The Caudilla Way</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- 01 STORY -->
+    <section class="story section" id="historia">
+      <div class="chapter"><span class="chapter__n">01</span><span class="chapter__s">/</span></div>
+      <div class="story__grid">
+        <div class="story__media">
+          <figure class="reveal-img story__img1"><img data-src="inicio3" alt="Plato de Caudilla" loading="lazy" /></figure>
+          <figure class="reveal-img story__img2"><img data-src="sala" alt="El salón de Caudilla" loading="lazy" /></figure>
+          <p class="script story__script">Santa Cruz</p>
+        </div>
+        <div class="story__text">
+          <p class="kicker" data-i18n="story_kicker">Nuestra Historia</p>
+          <h2 class="display split" data-i18n="story_title"></h2>
+          <p class="lead fade" data-i18n="story_p1"></p>
+          <p class="body fade" data-i18n="story_p2"></p>
+          <a href="#carta" class="link-arrow fade"><span data-i18n="story_cta">Ver la carta</span><i></i></a>
+          <div class="stats fade">
+            <div><strong data-count="12">0</strong><span data-i18n="stat_1"></span></div>
+            <div><strong data-count="7">0</strong><span data-i18n="stat_2"></span></div>
+            <div><strong data-count="13.8" data-suffix="K">0</strong><span data-i18n="stat_3"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote">
+      <div class="quote__bg" data-bg="flames"></div>
+      <blockquote>
+        <p class="quote__text" data-i18n="quote">Lo bueno siempre se comparte.</p>
+        <cite data-i18n="quote_by">— The Caudilla Way</cite>
+      </blockquote>
+    </section>
+
+    <!-- 02 FIRE / CUTS -->
+    <section class="fire" id="fuego">
+      <div class="fire__pin">
+        <div class="fire__head">
+          <div class="chapter"><span class="chapter__n">02</span><span class="chapter__s">/</span></div>
+          <p class="kicker" data-i18n="fire_kicker">El Fuego</p>
+          <h2 class="display display--xl"><span data-i18n="fire_title">Los cortes</span></h2>
+          <p class="body" data-i18n="fire_sub"></p>
+          <div class="fire__progress"><i></i></div>
+        </div>
+        <div class="fire__track" id="cuts"></div>
+      </div>
+    </section>
+
+    <!-- 03 CARTA -->
+    <section class="carta section" id="carta">
+      <div class="carta__head">
+        <div class="chapter"><span class="chapter__n">03</span><span class="chapter__s">/</span></div>
+        <p class="kicker" data-i18n="carta_kicker">La Carta</p>
+        <h2 class="display split" data-i18n="carta_title"></h2>
+      </div>
+      <div class="carta__wrap">
+        <aside class="carta__aside">
+          <div class="carta__tabs" role="tablist" id="carta-tabs"></div>
+          <figure class="carta__photo"><img id="carta-photo" alt="" /></figure>
+        </aside>
+        <div class="carta__panels" id="carta-panels"></div>
+      </div>
+      <p class="carta__note" data-i18n="carta_note"></p>
+    </section>
+
+    <!-- 04 CAVA -->
+    <section class="cava section" id="cava">
+      <div class="cava__grid">
+        <div class="cava__text">
+          <div class="chapter"><span class="chapter__n">04</span><span class="chapter__s">/</span></div>
+          <p class="kicker" data-i18n="cava_kicker">Cava & Coctelería</p>
+          <h2 class="display split" data-i18n="cava_title"></h2>
+          <p class="lead fade" data-i18n="cava_p1"></p>
+          <p class="body fade" data-i18n="cava_p2"></p>
+          <ul class="cava__list fade">
+            <li><span>I</span><span data-i18n="cava_l1"></span></li>
+            <li><span>II</span><span data-i18n="cava_l2"></span></li>
+            <li><span>III</span><span data-i18n="cava_l3"></span></li>
+            <li><span>IV</span><span data-i18n="cava_l4"></span></li>
+          </ul>
+          <p class="cava__ask fade"><span class="script">✦</span> <span data-i18n="cava_ask"></span></p>
+        </div>
+        <div class="cava__media">
+          <figure class="reveal-img cava__img1"><img data-src="wine" alt="Copa de vino tinto" loading="lazy" /></figure>
+          <figure class="reveal-img cava__img2"><img data-src="glasses" alt="Copas sobre la mesa" loading="lazy" /></figure>
+          <div class="cava__seal"><svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ">SHAKEN OR STIRRED ✦ OLIVE OR TWIST ✦ THE CAUDILLA WAY ✦ </textPath></text></svg><span>🍸</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 GALLERY -->
+    <section class="gallery section" id="galeria">
+      <div class="gallery__head">
+        <div>
+          <div class="chapter"><span class="chapter__n">05</span><span class="chapter__s">/</span></div>
+          <p class="kicker" data-i18n="gallery_kicker">Galería</p>
+          <h2 class="display split" data-i18n="gallery_title"></h2>
+        </div>
+        <a data-link="instagram" target="_blank" rel="noopener" class="link-arrow"><span data-i18n="gallery_follow"></span><i></i></a>
+      </div>
+      <div class="gallery__grid">
+        <figure class="g g1"><img data-src="carta1" alt="" loading="lazy" /><figcaption>A little luxury on a plate 🍸🐎</figcaption></figure>
+        <figure class="g g2"><img data-src="comfort1" alt="" loading="lazy" /><figcaption>Comfort food, the Caudilla way.</figcaption></figure>
+        <figure class="g g3"><img data-src="carnes" alt="" loading="lazy" /><figcaption>La carne, siempre igual de buena.</figcaption></figure>
+        <figure class="g g4"><img data-src="comfort2" alt="" loading="lazy" /><figcaption>Steak &amp; Fries a la Stroganoff.</figcaption></figure>
+        <figure class="g g5"><img data-src="ensaladas" alt="" loading="lazy" /><figcaption>Lo bueno siempre se comparte.</figcaption></figure>
+        <figure class="g g6"><img data-src="carta2" alt="" loading="lazy" /><figcaption>Just the two of us. 🍸🐎</figcaption></figure>
+        <figure class="g g7"><img data-src="inicio2" alt="" loading="lazy" /><figcaption>Dinner, the Caudilla way.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 06 VISIT -->
+    <section class="visit" id="visita">
+      <div class="visit__bg" data-bg="embers"></div>
+      <canvas class="embers" data-count="70" aria-hidden="true"></canvas>
+      <div class="visit__inner section">
+        <div class="chapter"><span class="chapter__n">06</span><span class="chapter__s">/</span></div>
+        <p class="kicker" data-i18n="visit_kicker">Reservas & Ubicación</p>
+        <h2 class="display display--xl split" data-i18n="visit_title"></h2>
+        <div class="visit__grid">
+          <div class="visit__col fade">
+            <h3 class="label" data-i18n="visit_hours">Horarios</h3>
+            <dl class="hours" id="hours"></dl>
+          </div>
+          <div class="visit__col fade">
+            <h3 class="label" data-i18n="visit_where">Dónde</h3>
+            <p class="addr" data-i18n="visit_addr"></p>
+            <a data-link="maps" target="_blank" rel="noopener" class="link-arrow"><span data-i18n="visit_directions"></span><i></i></a>
+          </div>
+          <div class="visit__col fade">
+            <h3 class="label" data-i18n="visit_contact">Reservas & Pickup</h3>
+            <a data-link="phone" class="phone"></a>
+            <a data-link="reserve" target="_blank" rel="noopener" class="btn btn--brass btn--block"><span data-i18n="visit_reserve">Reservar una mesa</span></a>
+            <a data-link="whatsapp" target="_blank" rel="noopener" class="btn btn--line btn--block"><span data-i18n="visit_whatsapp">WhatsApp</span></a>
+          </div>
+        </div>
+        <div class="map fade">
+          <iframe title="Mapa — Caudilla, Green Tower Torre II, Santa Cruz" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Green+Tower+Torre+II,+Equipetrol,+Santa+Cruz+de+la+Sierra,+Bolivia&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__word" aria-hidden="true">CAUDILLA</div>
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" data-src="logo" alt="Caudilla" />
+        <p class="footer__tag" data-i18n="footer_tag"></p>
+      </div>
+      <div class="footer__links">
+        <a data-link="instagram" target="_blank" rel="noopener">Instagram</a>
+        <a data-link="facebook" target="_blank" rel="noopener">Facebook</a>
+        <a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+        <a data-link="arriero" target="_blank" rel="noopener">El Arriero</a>
+      </div>
+      <div class="footer__legal">
+        <p>© <span id="year"></span> Caudilla. <span data-i18n="footer_rights"></span></p>
+        <p data-i18n="footer_resp"></p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

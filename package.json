@@ -1,0 +1,30 @@
+{
+  "name": "caudilla",
+  "version": "1.0.0",
+  "description": "Caudilla — Una parrilla contemporánea. Santa Cruz de la Sierra, Bolivia.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marvinmcv-svg/Chalkie-Clone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/marvinmcv-svg/Chalkie-Clone/issues"
+  },
+  "homepage": "https://github.com/marvinmcv-svg/Chalkie-Clone#readme",
+  "devDependencies": {
+    "vite": "^5.4.11"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.18"
+  },
+  "private": true,
+  "type": "module"
+}
